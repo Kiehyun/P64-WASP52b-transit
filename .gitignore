@@ -1,0 +1,13 @@
+# run outputs and local settings / 실행 산출물·개인 설정
+output/
+.env
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+# raw or intermediate images are never part of this repository / 영상 파일은 넣지 않는다
+*.fits
+*.fit
+*.fts
+*.fits.gz
+*.xisf

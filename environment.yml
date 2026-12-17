@@ -1,0 +1,19 @@
+# conda environment for this repository / 이 저장소용 conda 환경
+#   conda env create -f environment.yml
+#   conda activate p64-wasp52b
+name: p64-wasp52b
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy>=2.0
+  - pandas>=2.2
+  - scipy>=1.13
+  - astropy>=7.0
+  - astroquery>=0.4.9
+  - photutils>=2.0
+  - ccdproc>=2.4
+  - matplotlib>=3.9
+  - requests>=2.31
+  - reproject>=0.13
+  - pillow

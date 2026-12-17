@@ -1,0 +1,70 @@
+2026-07-04 08:29:27 [INFO] [171/199] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-07-04 08:29:27 [⚠️ WARNING]   WASP-52b_lightcurve_PS1.csv 없음 → 트랜짓 적합 생략 (02_02 선행 필요)
+2026-07-04 11:04:10 [INFO] [171/199] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-07-04 11:04:10 [⚠️ WARNING]   WASP-52b_lightcurve_PS1.csv 없음 → 트랜짓 적합 생략 (02_02 선행 필요)
+2026-07-05 11:45:05 [INFO] [171/199] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-07-05 11:45:05 [⚠️ WARNING]   WASP-52b_lightcurve_PS1.csv 없음 → 트랜짓 적합 생략 (02_02 선행 필요)
+2026-07-10 01:24:40 [INFO] [171/199] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-07-10 01:24:44 [INFO]   WASP-52b: N=293, per=1.74978d, Rp/Rs=0.1646, a/Rs=7.380, inc=85.35, tmid0=2460581.08313 BJD_TDB, phot=WASP-52b_lightcurve_ensemble.csv
+2026-07-10 01:25:01 [INFO]   데이터점별 잔차 RMS=0.16071 (N=293) → logs/WASP-52b_transit_points.csv
+2026-07-10 01:25:01 [✓ SUCCESS]   ✓ 트랜짓 적합 완료: Rp/Rs=0.32553±0.00416, depth=10.5967±0.2710%, Tmid=2460581.14304±0.00010 BJD_TDB → Transit_EXOTIC/WASP-52b_transit_fit.csv
+2026-07-10 22:27:16 [INFO] [2/3] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-07-10 22:27:20 [INFO]   WASP-52b: N=293, per=1.74978d, Rp/Rs=0.1646, a/Rs=7.380, inc=85.35, tmid0=2460581.08313 BJD_TDB, phot=WASP-52b_lightcurve_ensemble.csv
+2026-07-10 22:27:40 [INFO]   데이터점별 잔차 RMS=0.09511 (N=293) → logs/WASP-52b_transit_points.csv
+2026-07-10 22:27:40 [✓ SUCCESS]   ✓ 트랜짓 적합 완료: Rp/Rs=0.20557±0.02565, depth=4.2257±1.0545%, Tmid=2460581.07858±0.00454 BJD_TDB → Transit_EXOTIC/WASP-52b_transit_fit.csv
+2026-07-11 00:31:49 [INFO] [2/3] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-07-11 00:31:53 [INFO]   WASP-52b: N=293, per=1.74978d, Rp/Rs=0.1646, a/Rs=7.380, inc=85.35, tmid0=2460581.08313 BJD_TDB, phot=WASP-52b_lightcurve_ensemble.csv
+2026-07-11 00:32:13 [INFO]   데이터점별 잔차 RMS=0.09511 (N=293) → logs/WASP-52b_transit_points.csv
+2026-07-11 00:32:13 [✓ SUCCESS]   ✓ 트랜짓 적합 완료: Rp/Rs=0.20557±0.02565, depth=4.2257±1.0545%, Tmid=2460581.07858±0.00454 BJD_TDB → Transit_EXOTIC/WASP-52b_transit_fit.csv
+2026-07-15 21:53:57 [INFO] [2/3] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-07-15 21:54:01 [INFO]   WASP-52b: N=293, per=1.74978d, Rp/Rs=0.1646, a/Rs=7.380, inc=85.35, tmid0=2460581.08313 BJD_TDB, phot=WASP-52b_lightcurve_ensemble.csv
+2026-07-15 21:54:21 [INFO]   데이터점별 잔차 RMS=0.09541 (N=293) → logs/WASP-52b_transit_points.csv
+2026-07-15 21:54:21 [✓ SUCCESS]   ✓ 트랜짓 적합 완료: Rp/Rs=0.21247±0.02720, depth=4.5145±1.1561%, Tmid=2460581.07854±0.00463 BJD_TDB → Transit_EXOTIC/WASP-52b_transit_fit.csv
+2026-07-16 06:53:39 [INFO] [2/3] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-07-16 06:53:43 [INFO]   WASP-52b: N=293, per=1.74978d, Rp/Rs=0.1646, rprs_hi=0.500, a/Rs=7.380, inc=85.35, tmid0=2460581.08313 BJD_TDB, phot=WASP-52b_lightcurve_ensemble.csv
+2026-07-16 06:54:04 [INFO]   데이터점별 잔차 RMS=0.09538 (N=293) → logs/WASP-52b_transit_points.csv
+2026-07-16 06:54:04 [✓ SUCCESS]   ✓ 트랜짓 적합 완료: Rp/Rs=0.21194±0.02587, depth=4.4920±1.0964%, Tmid=2460581.07832±0.00500 BJD_TDB → Transit_EXOTIC/WASP-52b_transit_fit.csv
+2026-07-16 07:13:38 [INFO] [171/199] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-07-16 07:13:42 [INFO]   WASP-52b: N=293, per=1.74978d, Rp/Rs=0.1646, rprs_hi=0.500, a/Rs=7.380, inc=85.35, tmid0=2460581.08313 BJD_TDB, phot=WASP-52b_lightcurve_ensemble.csv
+2026-07-16 07:14:04 [INFO]   데이터점별 잔차 RMS=0.09538 (N=293) → logs/WASP-52b_transit_points.csv
+2026-07-16 07:14:04 [✓ SUCCESS]   ✓ 트랜짓 적합 완료: Rp/Rs=0.21194±0.02587, depth=4.4920±1.0964%, Tmid=2460581.07832±0.00500 BJD_TDB → Transit_EXOTIC/WASP-52b_transit_fit.csv
+2026-07-16 17:26:55 [INFO] [2/3] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-07-16 17:26:59 [INFO]   WASP-52b: N=293, per=1.74978d, Rp/Rs=0.1646, rprs_hi=0.500, a/Rs=7.380, inc=85.35, tmid0=2460581.08313 BJD_TDB, phot=WASP-52b_lightcurve_ensemble.csv
+2026-07-16 17:27:20 [INFO]   WASP-52b: ΔBIC=8.4 (Δchi2=19.8, n=293) → 미검출
+2026-07-16 17:27:20 [INFO]   데이터점별 잔차 RMS=0.09538 (N=293) → logs/WASP-52b_transit_points.csv
+2026-07-16 17:27:20 [✓ SUCCESS]   ✓ 트랜짓 적합 완료: Rp/Rs=0.21194±0.02587, depth=4.4920±1.0964%, Tmid=2460581.07832±0.00500 BJD_TDB → Transit_EXOTIC/WASP-52b_transit_fit.csv
+2026-07-16 17:47:55 [INFO] [171/199] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-07-16 17:47:59 [INFO]   WASP-52b: N=293, per=1.74978d, Rp/Rs=0.1646, rprs_hi=0.500, a/Rs=7.380, inc=85.35, tmid0=2460581.08313 BJD_TDB, phot=WASP-52b_lightcurve_ensemble.csv
+2026-07-16 17:48:20 [INFO]   WASP-52b: ΔBIC=8.4 (Δchi2=19.8, n=293) → 미검출
+2026-07-16 17:48:20 [INFO]   데이터점별 잔차 RMS=0.09538 (N=293) → logs/WASP-52b_transit_points.csv
+2026-07-16 17:48:20 [✓ SUCCESS]   ✓ 트랜짓 적합 완료: Rp/Rs=0.21194±0.02587, depth=4.4920±1.0964%, Tmid=2460581.07832±0.00500 BJD_TDB → Transit_EXOTIC/WASP-52b_transit_fit.csv
+2026-07-18 07:41:15 [INFO] [171/199] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-07-18 07:41:19 [INFO]   WASP-52b: N=293, per=1.74978d, Rp/Rs=0.1646, rprs_hi=0.500, a/Rs=7.380, inc=85.35, tmid0=2460581.08313 BJD_TDB, phot=WASP-52b_lightcurve_ensemble.csv
+2026-07-18 07:41:39 [INFO]   WASP-52b: ΔBIC=8.4 (Δchi2=19.7, n=293) → 미검출
+2026-07-18 07:41:39 [INFO]   데이터점별 잔차 RMS=0.09537 (N=293) → logs/WASP-52b_transit_points.csv
+2026-07-18 07:41:39 [✓ SUCCESS]   ✓ 트랜짓 적합 완료: Rp/Rs=0.21003±0.02588, depth=4.4114±1.0873%, Tmid=2460581.07829±0.00493 BJD_TDB → Transit_EXOTIC/WASP-52b_transit_fit.csv
+2026-07-19 07:26:30 [INFO] [2/3] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-07-19 07:26:35 [INFO]   WASP-52b: N=293, per=1.74978d, Rp/Rs=0.1646, rprs_hi=0.500, a/Rs=7.380, inc=85.35, tmid0=2460581.08313 BJD_TDB, phot=WASP-52b_lightcurve_ensemble.csv
+2026-07-19 07:26:53 [INFO]   WASP-52b: ΔBIC=4.9 (Δchi2=16.3, n=293) → 미검출
+2026-07-19 07:26:53 [INFO]   데이터점별 잔차 RMS=0.09294 (N=293) → logs/WASP-52b_transit_points.csv
+2026-07-19 07:26:53 [✓ SUCCESS]   ✓ 트랜짓 적합 완료: Rp/Rs=0.19925±0.02753, depth=3.9700±1.0971%, Tmid=2460581.07077±0.00768 BJD_TDB → Transit_EXOTIC/WASP-52b_transit_fit.csv
+2026-07-23 08:23:28 [INFO] [2/3] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-07-23 08:23:32 [INFO]   WASP-52b: N=293, per=1.74978d, Rp/Rs=0.1646, rprs_hi=0.500, a/Rs=7.380, inc=85.35, tmid0=2460581.08313 BJD_TDB, phot=WASP-52b_lightcurve_ensemble.csv
+2026-07-23 08:23:53 [INFO]   WASP-52b: ΔBIC=6.1 (Δchi2=17.5, n=293) → 미검출
+2026-07-23 08:23:53 [INFO]   데이터점별 잔차 RMS=0.09260 (N=293) → logs/WASP-52b_transit_points.csv
+2026-07-23 08:23:53 [✓ SUCCESS]   ✓ 트랜짓 적합 완료: Rp/Rs=0.20209±0.02808, depth=4.0842±1.1348%, Tmid=2460581.07040±0.00760 BJD_TDB → Transit_EXOTIC/WASP-52b_transit_fit.csv
+2026-08-01 22:17:53 [INFO] [171/199] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-08-01 22:17:58 [INFO]   WASP-52b: N=293, per=1.74978d, Rp/Rs=0.1646, rprs_hi=0.500, a/Rs=7.380, inc=85.35, tmid0=2460581.08313 BJD_TDB, phot=WASP-52b_lightcurve_ensemble.csv
+2026-08-01 22:19:01 [INFO]   WASP-52b: ΔBIC=5.9 (Δchi2=17.2, n=293) → 미검출
+2026-08-01 22:19:01 [INFO]   데이터점별 잔차 RMS=0.09358 (N=293) → logs/WASP-52b_transit_points.csv
+2026-08-01 22:19:01 [✓ SUCCESS]   ✓ 트랜짓 적합 완료: Rp/Rs=0.20180±0.02738, depth=4.0722±1.1052%, Tmid=2460581.06980±0.00734 BJD_TDB → Transit_EXOTIC/WASP-52b_transit_fit.csv
+2026-08-02 05:54:44 [INFO] [171/199] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-08-02 05:54:50 [INFO]   WASP-52b: N=293, per=1.74978d, Rp/Rs=0.1646, rprs_hi=0.500, a/Rs=7.380, inc=85.35, tmid0=2460581.08313 BJD_TDB, phot=WASP-52b_lightcurve_ensemble.csv
+2026-08-02 05:55:44 [INFO]   WASP-52b: ΔBIC=5.9 (Δchi2=17.2, n=293) → 미검출
+2026-08-02 05:55:44 [INFO]   데이터점별 잔차 RMS=0.09358 (N=293) → logs/WASP-52b_transit_points.csv
+2026-08-02 05:55:44 [✓ SUCCESS]   ✓ 트랜짓 적합 완료: Rp/Rs=0.20180±0.02738, depth=4.0722±1.1052%, Tmid=2460581.06980±0.00734 BJD_TDB → Transit_EXOTIC/WASP-52b_transit_fit.csv
+2026-08-03 16:50:09 [INFO] [171/199] WASP-52b_LIGHT_-_2024-09-27_-_GSON300_STF-8300M_-_1bin
+2026-08-03 16:50:14 [INFO]   WASP-52b: N=293, per=1.74978d, Rp/Rs=0.1646, rprs_hi=0.500, a/Rs=7.380, inc=85.35, tmid0=2460581.08313 BJD_TDB, phot=WASP-52b_lightcurve_ensemble.csv
+2026-08-03 16:51:04 [INFO]   WASP-52b: ΔBIC=5.9 (Δchi2=17.2, n=293) → 미검출
+2026-08-03 16:51:04 [INFO]   데이터점별 잔차 RMS=0.09358 (N=293) → logs/WASP-52b_transit_points.csv
+2026-08-03 16:51:04 [✓ SUCCESS]   ✓ 트랜짓 적합 완료: Rp/Rs=0.20180±0.02738, depth=4.0722±1.1052%, Tmid=2460581.06980±0.00734 BJD_TDB → Transit_EXOTIC/WASP-52b_transit_fit.csv

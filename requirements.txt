@@ -1,0 +1,18 @@
+# Python packages for this repository (pip).  Python >= 3.11 (tomllib); tested with 3.12.16.
+# 이 저장소의 파이썬 패키지(pip). 파이썬 3.11 이상(tomllib 사용), 3.12.16 에서 시험.
+#   pip install -r requirements.txt
+# Lower bounds = what the code needs. Comment = version installed where the public version
+# was checked (Windows 11, 2026-12).
+# 하한 = 코드가 요구하는 판, 주석 = 공개판 점검 환경의 판.
+numpy>=2.0            # 2.5.4
+pandas>=2.2           # 3.0.6
+scipy>=1.13           # 1.18.1   least squares (transit fit initialisation)
+astropy>=7.0          # 8.0.1    FITS, WCS, time (BJD_TDB), coordinates, airmass
+astroquery>=0.4.9     # 0.4.11   Pan-STARRS1 / Gaia catalogues, NASA Exoplanet Archive, VizieR (Claret LD), astrometry.net (optional)
+photutils>=2.0        # 2.3.0    aperture photometry, centroids, star finder
+ccdproc>=2.4          # 2.5.1    master bias/dark/flat combination (02_01)
+matplotlib>=3.9       # 3.11.2   figures
+requests>=2.31        # 2.34.2   NASA Exoplanet Archive TAP query
+reproject>=0.13       # 0.21.0   only for the field figure (plot_fits_field.py, north-up)
+pillow                # 12.3.0   only for comparing figures
+# optional: astro-ndslice (make_summary in _astro_utilities falls back to a small built-in version)
